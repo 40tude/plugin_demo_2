@@ -1,0 +1,8 @@
+[package]
+name = "host-app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+plugin-interface = { path = "../plugin-interface" }
+libloading = "0.8"

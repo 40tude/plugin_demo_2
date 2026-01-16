@@ -1,0 +1,6 @@
+target/
+temp/
+.env
+report.json
+report.txt
+report.csv

@@ -1,0 +1,14 @@
+[workspace]
+members = [
+    "plugin-interface",
+    "plugin-txt",
+    "plugin-json",
+    "host-app",
+    # "plugin-csv",
+]
+resolver = "3" # Read https://doc.rust-lang.org/cargo/reference/resolver.html#resolver-versions
+
+# Optional: default build profiles for all members
+[profile.release]
+# lto = true
+# codegen-units = 1
